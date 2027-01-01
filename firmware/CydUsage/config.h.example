@@ -1,0 +1,16 @@
+#pragma once
+
+// 复制本文件后填写你自己的配置（config.h 已被 .gitignore 忽略，不会被提交）
+#define WIFI_SSID "your-wifi-ssid"
+#define WIFI_PASS "your-wifi-password"
+
+// 设备自带热点（手机连它即可，无需路由器/外网）
+#define AP_SSID "WordDevice"
+#define AP_PASS "12345678"
+
+#define DEEPSEEK_KEY "sk-your-deepseek-api-key"
+
+#define REFRESH_SEC 30
+
+// 蓝牙 A2DP 目标设备名（你的蓝牙耳机/音箱名称，需完全一致；区分大小写）
+#define BT_DEVICE_NAME "your-bluetooth-device-name"

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "知匣单词：词库管理与设备同步"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "知匣单词主界面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "知匣单词"
+    }
+  ]
+}

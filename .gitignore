@@ -1,0 +1,22 @@
+# build outputs / local tools
+build/
+app/build/
+app/entry/build/
+app/.hvigor/
+app/.hvigorhome/
+app/.idea/
+app/oh_modules/
+app/entry/oh_modules/
+app/local.properties
+app/Microsoft/
+app/dist/
+**/*.hap
+
+# local secrets / large data
+firmware/CydUsage/config.h
+app/tools/ecdict.csv
+
+# backups
+*.bak
+*.bak.*
+*.broken-*

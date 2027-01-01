@@ -1,0 +1,10 @@
+{
+  "modelVersion": "5.0.0",
+  "license": "ISC",
+  "devDependencies": {},
+  "name": "zhixiawords",
+  "description": "知匣单词 - CYD 词库管理与同步",
+  "repository": {},
+  "version": "1.0.0",
+  "dependencies": {}
+}
